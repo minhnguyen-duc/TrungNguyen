@@ -22,9 +22,6 @@ export function Hero() {
           <h1 className="font-display text-5xl leading-tight text-ink sm:text-6xl">
             Xin lỗi em
           </h1>
-          <p className="mx-auto mt-8 max-w-sm font-body leading-relaxed text-muted">
-            Đây không phải lời níu kéo. Chỉ là vài điều tôi chưa kịp nói cho đúng.
-          </p>
         </motion.div>
       </Container>
 
