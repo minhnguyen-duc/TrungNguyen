@@ -14,7 +14,6 @@ export function Ending() {
             className="object-cover"
           />
         </div>
-        <p className="mt-10 font-display text-2xl italic text-ink">Tạm biệt em!</p>
       </Container>
     </section>
   );
