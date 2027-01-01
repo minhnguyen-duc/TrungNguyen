@@ -1,44 +1,20 @@
-"use client";
-
-import { motion } from "framer-motion";
+import Image from "next/image";
 import { Container } from "@/components/Container";
-import { Button } from "@/components/ui/button";
-import { useToast } from "@/components/ui/toast-context";
 
 export function Ending() {
-  const { toast } = useToast();
-
   return (
-    <section
-      aria-label="Lời chúc cuối"
-      className="flex min-h-[80svh] flex-col items-center justify-center py-32 text-center"
-    >
-      <Container className="flex flex-col items-center">
-        <motion.blockquote
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="max-w-md font-display text-2xl italic leading-relaxed text-ink sm:text-3xl"
-        >
-          &ldquo;Những kỷ niệm đẹp nhất, thường là những kỷ niệm lặng lẽ nhất.&rdquo;
-        </motion.blockquote>
-
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7, delay: 0.25, ease: "easeOut" }}
-          className="mt-12"
-        >
-          <Button
-            onClick={() =>
-              toast({ title: "Cảm ơn vì đã ghé qua." })
-            }
-          >
-            Chúc em một hành trình thật đẹp.
-          </Button>
-        </motion.div>
+    <section aria-label="Kết" className="py-24 text-center">
+      <Container className="flex max-w-xl flex-col items-center">
+        <div className="relative aspect-[3/4] w-full max-w-xs overflow-hidden rounded-xl">
+          <Image
+            src="/gallery/rainy-courtyard.jpg"
+            alt="Mưa rơi trên sân vườn nhìn qua cửa kính"
+            fill
+            sizes="320px"
+            className="object-cover"
+          />
+        </div>
+        <p className="mt-10 font-display text-2xl italic text-ink">Tạm biệt, và cảm ơn em.</p>
       </Container>
     </section>
   );
