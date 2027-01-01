@@ -16,9 +16,10 @@ const playfair = Playfair_Display({
   display: "swap",
 });
 
-const title = "Thank you";
+const title = "Xin lỗi em";
 export const metadata: Metadata = {
   title,
+  robots: { index: false, follow: false },
   icons: {
     icon: "/favicon.svg",
   },
