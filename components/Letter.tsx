@@ -10,6 +10,7 @@ const LINES = [
   "Anh nhận ra em không thích điều đó và vạch rõ ranh giới nên anh đã cố gắng hạn chế nhưng anh không biết sao cứ hôm nào anh ráng né là đúng như hôm đó vô tình gặp. Anh không nói xạo đâu. Mà anh không biết em có vào đây để đọc nữa hay không. Nếu một ngày em vô tình đọc được thì anh mong em tha thứ cho những gì anh đã làm, dù vô tình hay cố ý anh đã làm cho em sợ.",
   "Em là cô gái tốt, theo cách anh nhìn. Anh không thích vì em chỉ đẹp đâu, mà chắc cũng do duyên nợ. Anh mong là dù sau này đi đâu và làm gì em cũng thật rạng rỡ và tốt bụng.",
   "Anh xin lỗi em vì tất cả, anh mong em thật thành công và hạnh phúc. Dù em làm điều gì, đi bất cứ đâu anh thật tâm , cầu chúc  mọi điều tốt đẹp cho em.",
+  "Nếu một ngày em đọc được và bỏ qua cho anh, anh mong em bỏ block Facebook cho anh nhen. Còn nếu em không muốn thì cũng không sao, anh tôn trọng quyết định của em.",
   "À, hôm nay là 1/1/2027 nè .",
   "Anh chúc em năm mới nhiều may mắn và hạnh phúc nhen em.",
 ];
