@@ -20,7 +20,7 @@ export function Hero() {
             Nếu em tình cờ đọc được
           </p>
           <h1 className="font-display text-5xl leading-tight text-ink sm:text-6xl">
-            Xin lỗi em
+            Xin lỗi em,
           </h1>
         </motion.div>
       </Container>
