@@ -8,7 +8,7 @@ export function Ending() {
         <div className="relative aspect-[3/4] w-full max-w-xs overflow-hidden rounded-xl">
           <Image
             src="/gallery/new-year-2027.svg"
-            alt="Ly cà phê mỉm cười giữa pháo hoa, chúc mừng năm mới 2027"
+            alt="Pháo hoa rực rỡ, chúc mừng năm mới 2027"
             unoptimized
             fill
             sizes="320px"
