@@ -7,8 +7,9 @@ export function Ending() {
       <Container className="flex max-w-xl flex-col items-center">
         <div className="relative aspect-[3/4] w-full max-w-xs overflow-hidden rounded-xl">
           <Image
-            src="/gallery/rainy-courtyard.jpg"
-            alt="Mưa rơi trên sân vườn nhìn qua cửa kính"
+            src="/gallery/new-year-2027.svg"
+            alt="Ly cà phê mỉm cười giữa pháo hoa, chúc mừng năm mới 2027"
+            unoptimized
             fill
             sizes="320px"
             className="object-cover"
